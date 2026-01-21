@@ -20,7 +20,15 @@ yarn-error.log*
 .vercel
 *.tsbuildinfo
 client/next-env.d.ts
+client/.env
 
 server/node_modules
+server/.env
 
 contracts/lib
+contracts/.env
+contracts/out
+contracts/cache
+contracts/broadcast
+
+notes.txt
